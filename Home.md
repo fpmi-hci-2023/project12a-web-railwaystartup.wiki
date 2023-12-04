@@ -10,6 +10,3 @@ https://goo.su/jpmT
 
 # Презентация проекта
 https://goo.su/CRlE7HN
-
-# Функциональные требования
-https://goo.su/2FUu2eK
