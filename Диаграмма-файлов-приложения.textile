@@ -1,4 +1,4 @@
-\begin{verbatim}
+.
 ├── app
 │   ├── admin.py
 │   ├── apps.py
@@ -28,7 +28,7 @@
 │   │   ├── 0021_remove_booking_sub_date.py
 │   │   ├── 0022_booking_travel_date.py
 │   │   ├── __init__.py
-│   │   └── __pycache__
+│   │   └── pycache
 │   │       ├── 0001_initial.cpython-310.pyc
 │   │       ├── 0002_feedback.cpython-310.pyc
 │   │       ├── 0003_contactform.cpython-310.pyc
@@ -43,21 +43,21 @@
 │   │       ├── 0012_alter_train_name.cpython-310.pyc
 │   │       ├── 0013_alter_train_name.cpython-310.pyc
 │   │       ├── 0014_booking_ticket_payment_bookingdetail_billinginfo.cpython-310.pyc
-│       ├── 0015_rename_created_at_bookingdetail_booking_dt_and_more.cpython-310.pyc
-│       ├── 0016_alter_payment_status.cpython-310.pyc
-│       ├── 0017_remove_ticket_arrival.cpython-310.pyc
-│       ├── 0018_remove_ticket_ticket_id.cpython-310.pyc
-│       ├── 0019_booking_travel_dt.cpython-310.pyc
-│       ├── 0020_booking_sub_date.cpython-310.pyc
-│       ├── 0021_remove_booking_sub_date.cpython-310.pyc
-│       ├── 0022_booking_travel_date.cpython-310.pyc
-│       └── __init__.cpython-310.pyc
+│   │       ├── 0015_rename_created_at_bookingdetail_booking_dt_and_more.cpython-310.pyc
+│   │       ├── 0016_alter_payment_status.cpython-310.pyc
+│   │       ├── 0017_remove_ticket_arrival.cpython-310.pyc
+│   │       ├── 0018_remove_ticket_ticket_id.cpython-310.pyc
+│   │       ├── 0019_booking_travel_dt.cpython-310.pyc
+│   │       ├── 0020_booking_sub_date.cpython-310.pyc
+│   │       ├── 0021_remove_booking_sub_date.cpython-310.pyc
+│   │       ├── 0022_booking_travel_date.cpython-310.pyc
+│   │       └── init.cpython-310.pyc
 │   ├── models.py
-│   ├── __pycache__
+│   ├── pycache
 │   │   ├── admin.cpython-310.pyc
 │   │   ├── apps.cpython-310.pyc
 │   │   ├── forms.cpython-310.pyc
-│   │   ├── __init__.cpython-310.pyc
+│   │   ├── init.cpython-310.pyc
 │   │   ├── models.cpython-310.pyc
 │   │   ├── pdf.cpython-310.pyc
 │   │   ├── process.cpython-310.pyc
@@ -65,7 +65,7 @@
 │   ├── templatetags
 │   │   ├── custom_filter_date.py
 │   │   ├── custom_filter.py
-│   │   └── __pycache__
+│   │   └── pycache
 │   │       ├── custom_filter.cpython-310.pyc
 │   │       └── custom_filter_date.cpython-310.pyc
 │   ├── tests.py
@@ -74,8 +74,8 @@
 ├── lttp
 │   ├── asgi.py
 │   ├── __init__.py
-│   ├── __pycache__
-│   │   ├── __init__.cpython-310.pyc
+│   ├── pycache
+│   │   ├── init.cpython-310.pyc
 │   │   ├── settings.cpython-310.pyc
 │   │   ├── urls.cpython-310.pyc
 │   │   └── wsgi.cpython-310.pyc
@@ -109,4 +109,3 @@
     ├── signup.html
     ├── ticket.html
     └── verify_ticket.html
-\end
