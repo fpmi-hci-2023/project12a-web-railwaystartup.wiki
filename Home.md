@@ -11,8 +11,5 @@ https://goo.su/jpmT
 # Презентация проекта
 https://goo.su/CRlE7HN
 
-# Схема базы данных
-https://goo.su/wGbx18E
-
 # Функциональные требования
 https://goo.su/2FUu2eK
