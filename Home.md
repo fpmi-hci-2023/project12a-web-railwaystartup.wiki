@@ -10,3 +10,6 @@ https://goo.su/jpmT
 
 # Презентация проекта
 https://goo.su/CRlE7HN
+
+# Отчёт по проекту
+https://docs.google.com/document/d/1awdDUuwe8jw5M50odntMNwBDuA6X81wjzal9ckDE0Xs/edit?usp=sharing
